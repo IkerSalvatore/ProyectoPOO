@@ -1,35 +1,35 @@
 public class Alumno {
-/*
-Clase Alumno:
-• Atributos: nombre, matricula,  calificaciones.
-• Métodos: constructor, setCalificacion(), calcularPromedio(), mostrarAlumno().
-• Conceptos: encapsulamiento, arreglos, métodos con parámetros.
-*/
 
-// atributos
-String nombre;
-String matricula;
-int calificacion1, calificacion2, calificacion3;
+    // Atributos
+    String nombre;
+    String matricula;
+    double cal1;
+    double cal2;
+    double cal3;
 
-public Alumno (){
-}
+    // Constructor
+    public Alumno(String nombre, String matricula) {
+        this.nombre = nombre;
+        this.matricula = matricula;
+    }
 
+    // Método para poner calificaciones
+    public void setCalificaciones(double c1, double c2, double c3) {
+        cal1 = c1;
+        cal2 = c2;
+        cal3 = c3;
+    }
 
+    // Calcular promedio
+    public double calcularPromedio() {
+        return (cal1 + cal2 + cal3) / 3;
+    }
 
-
-public void setCalificacion(){
-System.out.println("Ingresa tu 1ra Calificacion");
-System.out.println("Ingresa tu 2da Calificacion");
-System.out.println("Ingresa tu 3ra Calificacion"); 
-}
-
-public double calcularPromedio(double a, double b, double c, double resultado){
-  System.out.println("ingresa tu 1er calificacion");
-  double=
-  resultado=a+b+c/3;
-  return resultado;
-}
-
-
-
+    // Mostrar información
+    public void mostrarAlumno() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Matricula: " + matricula);
+        System.out.println("Promedio: " + calcularPromedio());
+        System.out.println("-------------------");
+    }
 }
